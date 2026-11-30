@@ -66,6 +66,8 @@ Whether you're building a data pipeline, monitoring competitors, feeding an AI m
 - [Rednote (Xiaohongshu) Profile Scraper](https://apify.com/parsebird/rednote-profile-scraper?fpr=5wqcrs) - Scrape user profiles from Rednote (小红书) — bio, follower count, following, likes, RedID, location, gender, and tags. `pay-per-event`
 - [Rednote (Xiaohongshu) Posts Scraper](https://apify.com/parsebird/rednote-posts-scraper?fpr=5wqcrs) - Scrape all posts from Rednote user profiles — titles, cover images, likes, and post type. `pay-per-event`
 
+- [SocialMediaScraper](https://socialmediascraper.org/) - Paid REST API for public social profiles, comments and available transcripts, with MIT MCP adapters for offline request previews. `pay-per-request`
+
 ## Newsletters & Publishing
 
 - [Substack Leaderboard Scraper](https://apify.com/parsebird/substack-leaderboard-scraper?fpr=5wqcrs) - Scrape Substack leaderboard rankings across 30 categories. Extract top bestseller and rising publications with subscriber counts, pricing tiers, author details, and ranking metrics. `pay-per-event`
