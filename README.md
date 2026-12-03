@@ -81,6 +81,8 @@ Whether you're building a data pipeline, monitoring competitors, feeding an AI m
 
 - [Agent Skills Scraper](https://apify.com/parsebird/agent-skills-scraper?fpr=5wqcrs) - Extract deep metadata from skills.sh, the open agent skills directory. Scrape weekly installs, GitHub stars, security audits, agent adoption breakdown, and SKILL.md content. `pay-per-event`
 
+- [GimmePage](https://gimmepage.com/) - Fetch a public page as HTML or Markdown through an API or hosted MCP server, with optional browser rendering and prepaid credits. `pay-per-page`
+
 ## Media & Content
 
 - [YouTube Thumbnail Downloader](https://apify.com/parsebird/youtube-thumbnail-downloader?fpr=5wqcrs) - Download YouTube video thumbnails in bulk. Choose quality, auto-fallback to lower resolutions, and save images to key-value store or dataset. `pay-per-event`
