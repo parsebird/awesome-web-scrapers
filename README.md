@@ -47,6 +47,7 @@ Whether you're building a data pipeline, monitoring competitors, feeding an AI m
 - [We Work Remotely Jobs Scraper](https://apify.com/parsebird/wwr-jobs-scraper?fpr=5wqcrs) - Scrape remote job listings from the world's largest remote job board. Filter by category, country, salary range, engagement type, and skills. `pay-per-event`
 - [Dribbble Jobs Scraper](https://apify.com/parsebird/dribbble-jobs-scraper?fpr=5wqcrs) - Scrape design job listings from Dribbble. Filter by specialty, location, remote, full-time, or freelance. `pay-per-event`
 - [Hiring.cafe Jobs Scraper](https://apify.com/parsebird/hiring-cafe-scraper?fpr=5wqcrs) - Scrape detailed job listings from Hiring.cafe — titles, salaries, companies, locations, tech stacks, and 30+ fields from 2.8M+ aggregated postings across 46 ATS platforms. `pay-per-event`
+- [The Ultimate Jobs App](https://apify.com/apifmcpfactory/jobs-api-all-sources) - Combine vacancy sources into a deduplicated job board feed in CSV, XML or JSON. `pay-per-event`
 
 ## Real Estate
 
