@@ -47,6 +47,7 @@ Whether you're building a data pipeline, monitoring competitors, feeding an AI m
 - [We Work Remotely Jobs Scraper](https://apify.com/parsebird/wwr-jobs-scraper?fpr=5wqcrs) - Scrape remote job listings from the world's largest remote job board. Filter by category, country, salary range, engagement type, and skills. `pay-per-event`
 - [Dribbble Jobs Scraper](https://apify.com/parsebird/dribbble-jobs-scraper?fpr=5wqcrs) - Scrape design job listings from Dribbble. Filter by specialty, location, remote, full-time, or freelance. `pay-per-event`
 - [Hiring.cafe Jobs Scraper](https://apify.com/parsebird/hiring-cafe-scraper?fpr=5wqcrs) - Scrape detailed job listings from Hiring.cafe — titles, salaries, companies, locations, tech stacks, and 30+ fields from 2.8M+ aggregated postings across 46 ATS platforms. `pay-per-event`
+- [Greenhouse, Lever & Ashby Jobs Scraper](https://apify.com/8studio/us-ats-jobs-feed?utm_source=github&utm_medium=list&utm_campaign=awesome-web-scrapers) - Get open jobs from the Greenhouse, Lever and Ashby boards of the companies you list, in one format with title, location and apply link. `pay-per-event`
 
 ## Real Estate
 
@@ -90,6 +91,7 @@ Whether you're building a data pipeline, monitoring competitors, feeding an AI m
 - [Data Cleaner](https://apify.com/parsebird/data-cleaner?fpr=5wqcrs) - Clean messy data — remove nulls, normalize case, trim whitespace, format phone numbers and emails, extract domains, and convert types. Works with Apify datasets or direct JSON input. `pay-per-event`
 - [Data Deduplicator](https://apify.com/parsebird/dataset-deduplicator?fpr=5wqcrs) - Merge and deduplicate Apify datasets by any field combination. Remove duplicate rows while keeping first or last occurrence. Supports case-insensitive matching. `pay-per-event`
 - [HTTP Request](https://apify.com/parsebird/http-request-actor?fpr=5wqcrs) - Send HTTP requests (GET, POST, PUT, PATCH, DELETE) to any API endpoint with customizable headers, parameters, and body data. Forward responses via callback URL. `pay-per-event`
+- [Domain RDAP, DNS, SPF & DMARC Checker](https://apify.com/8studio/domain-intel?utm_source=github&utm_medium=list&utm_campaign=awesome-web-scrapers) - Check a list of domains and get one row each: registrar, dates, DNS records, and a pass, warn or fail mail setup check with reasons. `pay-per-event`
 
 ---
 
